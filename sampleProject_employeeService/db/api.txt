@@ -1,0 +1,35 @@
+Check your Apis by hit on the terminal
+
+
+
+curl -X POST http://localhost:4004/odata/v4/e/Employees \
+-H "Content-Type: application/json" \
+-d '{
+  "firstName": "Rahul",
+  "lastName": "Kumar",
+  "email": "rahul.kumar@test.com",
+  "phone": "9876543210",
+  "salary": 50000,
+  "hireDate": "2024-01-10"
+}'
+
+
+
+
+curl -X POST http://localhost:4004/odata/v4/e/Departments \
+-H "Content-Type: application/json" \
+-d '{"name":"Finance"}'
+
+
+
+curl http://localhost:4004/odata/v4/e/Departments
+
+
+curl -X DELETE "http://localhost:4004/odata/v4/e/Departments(8c526f8a-c71d-46ee-a306-e9858c9ef26b)"
+
+
+curl -X PATCH "http://localhost:4004/odata/v4/e/Employees(73dd6644-498c-4a67-865f-966bacafb988)" \
+-H "Content-Type: application/json" \
+-d '{
+  "firstName": "Rahul Updated"
+}'
