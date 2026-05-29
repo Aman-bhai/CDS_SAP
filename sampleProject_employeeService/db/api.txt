@@ -1,7 +1,6 @@
 Check your Apis by hit on the terminal
 
 
-
 curl -X POST http://localhost:4004/odata/v4/e/Employees \
 -H "Content-Type: application/json" \
 -d '{
